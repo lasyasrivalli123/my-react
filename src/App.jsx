@@ -21,7 +21,7 @@ function App() {
 
         {/* Header with cart count */}
         <div className="flex items-center justify-between mb-6">
-          <h1 className="text-2xl font-bold text-gray-800">Products</h1>
+          <h1 className="text-2xl font-bold text-gray-800"> All Products</h1>
 
           
         </div>
